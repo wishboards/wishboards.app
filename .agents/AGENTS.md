@@ -9,7 +9,7 @@ This document outlines the core coding conventions, architectural invariants, gi
 - **Description:** The official public web presence, interactive showcase, and live demonstration directory for the Wishboard ecosystem (`https://wishboards.app` and `https://www.wishboards.app`).
 - **Tech Stack:** React 19, TypeScript, Vite, and custom Vanilla CSS.
 - **Hosting & Infrastructure:** AWS CloudFront distribution (with Origin Access Control and edge redirect CloudFront Functions) in front of an Amazon S3 static website bucket, provisioned via AWS SAM (`template.yaml`).
-- **Intellectual Property:** The website copy, branding, design assets, and domain identity are proprietary (All Rights Reserved), presenting open-source MIT core software (`wishboards/wishboard` and `wishboards/matching-engine`).
+- **Intellectual Property:** The website copy, branding, design assets, and domain identity are proprietary (All Rights Reserved), presenting CC BY-NC 4.0 core software (`wishboards/wishboard` and `wishboards/matching-engine`).
 
 ---
 

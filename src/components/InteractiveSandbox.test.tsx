@@ -14,7 +14,7 @@ describe("InteractiveSandbox", () => {
     fireEvent.click(screen.getByText(/Dynamic Rule Matching/i));
     expect(
       screen.getByText(
-        /Wishboard uses deterministic, profile-driven rules evaluated directly in SQLite/i,
+        /Wishboard evaluates deterministic, profile-driven rules in @wishboards\/matching-engine from rules stored in SQLite/i,
       ),
     ).toBeInTheDocument();
 

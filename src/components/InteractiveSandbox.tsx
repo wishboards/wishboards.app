@@ -589,9 +589,10 @@ export const InteractiveSandbox: React.FC = () => {
                   <p
                     style={{ color: "var(--text-secondary)", marginBottom: 14 }}
                   >
-                    Wishboard uses deterministic, profile-driven rules evaluated
-                    directly in SQLite. There are no opaque scoring models or
-                    synthetic percentage ratings.
+                    Wishboard evaluates deterministic, profile-driven rules in
+                    @wishboards/matching-engine from rules stored in SQLite.
+                    There are no opaque scoring models or synthetic percentage
+                    ratings.
                   </p>
                   <div
                     style={{

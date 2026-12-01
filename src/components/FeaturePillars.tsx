@@ -15,7 +15,7 @@ export const FeaturePillars: React.FC = () => {
     {
       icon: "⚡",
       title: "Intelligent Rules Engine",
-      desc: "Powered by a deterministic matching engine that understands complementary connections (mentors ↔ mentees, hiring ↔ job seekers, game masters ↔ players) and identity sticker taxonomies—with optional, opt-in AI tag suggestions and semantic search (disabled by default) that never auto-mutate wishes.",
+      desc: "Powered by the deterministic @wishboards/matching-engine—complete with built-in validateRuleset linting for rule conflicts and cycles—to connect complementary roles (mentors ↔ mentees, hiring ↔ job seekers, game masters ↔ players). Optional, opt-in AI tag suggestions (disabled by default) stream to creators in real time via creator-only WebSocket channels alongside semantic search, and never auto-mutate wishes.",
     },
     {
       icon: "📷",
@@ -35,12 +35,12 @@ export const FeaturePillars: React.FC = () => {
     {
       icon: "🎛️",
       title: "Profile-Driven Configuration",
-      desc: "Switch event contexts instantly without touching code. Profiles define custom stickers, categories, rules, and seed wishes in version-controlled YAML, paired with 4 built-in theme presets (including WCAG AAA High Contrast) and live host branding.",
+      desc: "Switch event contexts without touching code. Version-controlled YAML profiles define categories, rules, and declarative sanitized SVG stickers—paired with 4 theme presets (including WCAG AAA High Contrast), live host branding, and an admin-governed taxonomy queue that promotes runtime DB-over-YAML overrides and exports clean YAML & SVG patches.",
     },
     {
       icon: "✨",
-      title: "100% Open Source & Auditable",
-      desc: "MIT-licensed with zero proprietary SDKs or third-party analytics trackers. Pair programming and fork-friendly tooling with automated quality gates and SonarQube verification.",
+      title: "Source-Available & Auditable",
+      desc: "Core software is licensed under CC BY-NC 4.0 (free for non-commercial, personal, and community events) with zero proprietary SDKs or third-party analytics trackers—backed by fork-friendly tooling, automated quality gates, and SonarQube verification.",
     },
   ];
 
