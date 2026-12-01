@@ -34,6 +34,6 @@ This document outlines the core coding conventions, architectural invariants, gi
 ## 4. Git, CI/CD & Deployment Workflows
 
 - **Release-Driven Deployments:** Site releases and versioning are managed via `release-please` (`release-please-config.json` and `.release-please-manifest.json`). Merging a release pull request automatically initiates the AWS SAM deployment, synchronizes production static assets to S3, and invalidates the CloudFront cache.
-- **Continuous Integration:** The `CI` workflow (`.github/workflows/ci.yml`) runs ESLint, type-checking, and the Vite production build on every push and pull request.
+- **Continuous Integration:** The `CI` workflow (`.github/workflows/ci.yml`) runs Prettier formatting (`npm run format:check`), ESLint (`npm run lint`), TypeScript type-checking & Vite production build (`npm run build`), and Vitest unit/accessibility tests (`npm test`) on every push and pull request.
 - **Dependency Hygiene:** Dependabot updates are scheduled weekly and grouped by minor/patch versions (`.github/dependabot.yml`).
 - **Windows / PowerShell Shell Safety (`--body-file`):** When authoring Pull Request descriptions or issue bodies using the GitHub CLI (`gh`), never pass multiline or markdown strings inline. Always write the text to a temporary scratch file and pass `--body-file <path>` to prevent PowerShell quote/escape corruption.

@@ -21,6 +21,7 @@ This repository contains the marketing, documentation showcase, and interactive 
   - [conference.wishboards.app](https://conference.wishboards.app) — Professional & Tech Unconference profile.
   - [ai.wishboards.app](https://ai.wishboards.app) — Lifestyle profile with optional Cloud AI enabled for side-by-side comparison.
 - **Zero Cloud Costs:** Infrastructure runs 100% within the AWS Always Free Tier via Amazon CloudFront (OAC) and Amazon S3.
+- **UI Component Catalog (Storybook):** Live interactive component explorer at [wishboards.github.io/wishboard/storybook](https://wishboards.github.io/wishboard/storybook/) across 4 themes and 5 tactile card swatches.
 
 ---
 
@@ -47,11 +48,17 @@ npm install
 # Start local development server
 npm run dev
 
-# Run production build and type-checking
-npm run build
+# Check Prettier formatting
+npm run format:check
 
 # Run linter
 npm run lint
+
+# Run production build and type-checking
+npm run build
+
+# Run unit & WCAG 2.1 AA accessibility tests
+npm test
 ```
 
 ---

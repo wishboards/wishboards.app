@@ -74,5 +74,12 @@ describe("DemoShowcase", () => {
       "href",
       "https://wishboards.github.io/wishboard/component-catalog/",
     );
+
+    expect(
+      screen.getByText(/real-time creator-only notifications/i),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/non-lossy card streamlining/i),
+    ).toBeInTheDocument();
   });
 });
