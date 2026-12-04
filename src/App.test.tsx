@@ -65,4 +65,22 @@ describe("App Component", () => {
       "https://wishboards.github.io/wishboard/storybook/",
     );
   });
+
+  it("attributes core software to CC BY-NC 4.0 and current features", () => {
+    const { container } = render(<App />);
+
+    expect(container.textContent).not.toMatch(/\bMIT\b/);
+    expect(screen.getByText(/Source & Repositories/i)).toBeInTheDocument();
+
+    const coreLicenseLink = screen.getByText(/Core CC BY-NC 4\.0 License/i);
+    expect(coreLicenseLink.closest("a")).toHaveAttribute(
+      "href",
+      "https://github.com/wishboards/wishboard/blob/main/LICENSE",
+    );
+
+    expect(screen.getByText(/validateRuleset/i)).toBeInTheDocument();
+    expect(
+      screen.getByText(/admin-governed taxonomy queue/i),
+    ).toBeInTheDocument();
+  });
 });

@@ -166,8 +166,9 @@ export const DemoShowcase: React.FC = () => {
                 Runs the exact same <strong>Lifestyle</strong> event profile as{" "}
                 <code>demo.wishboards.app</code>, with the optional Cloud AI
                 provider turned on so you can compare human-in-the-loop tag
-                suggestions and semantic search side-by-side against the default
-                AI-off stack.
+                suggestions, real-time creator-only notifications, non-lossy
+                card streamlining, and semantic search side-by-side against the
+                default AI-off stack.
               </p>
             </div>
             <div className="demo-card-secondary-actions">

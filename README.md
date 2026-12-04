@@ -9,7 +9,7 @@ The official public web presence and live demonstration directory for the **[Wis
 
 ## Overview
 
-Wishboard is an open-source, private, and disconnected social connection board engineered for conventions, conferences, unconferences, and community gatherings.
+Wishboard is a source-available (CC BY-NC 4.0), private, and disconnected social connection board engineered for conventions, conferences, unconferences, and community gatherings.
 
 This repository contains the marketing, documentation showcase, and interactive simulator web application for `https://wishboards.app` (and `https://www.wishboards.app`).
 
@@ -19,7 +19,9 @@ This repository contains the marketing, documentation showcase, and interactive 
 - **Live Demonstrations Showcase:** Direct directory linking to live production demo stacks:
   - [demo.wishboards.app](https://demo.wishboards.app) — Lifestyle & Community Meetup profile.
   - [conference.wishboards.app](https://conference.wishboards.app) — Professional & Tech Unconference profile.
+  - [ai.wishboards.app](https://ai.wishboards.app) — Lifestyle profile with optional Cloud AI enabled for side-by-side comparison.
 - **Zero Cloud Costs:** Infrastructure runs 100% within the AWS Always Free Tier via Amazon CloudFront (OAC) and Amazon S3.
+- **UI Component Catalog (Storybook):** Live interactive component explorer at [wishboards.github.io/wishboard/storybook](https://wishboards.github.io/wishboard/storybook/) across 4 themes and 5 tactile card swatches.
 
 ---
 
@@ -46,11 +48,17 @@ npm install
 # Start local development server
 npm run dev
 
-# Run production build and type-checking
-npm run build
+# Check Prettier formatting
+npm run format:check
 
 # Run linter
 npm run lint
+
+# Run production build and type-checking
+npm run build
+
+# Run unit & WCAG 2.1 AA accessibility tests
+npm test
 ```
 
 ---
@@ -77,8 +85,8 @@ This repository uses **[release-please](https://github.com/googleapis/release-pl
 
 ## Related Repositories
 
-- **[wishboards/wishboard](https://github.com/wishboards/wishboard):** The core open-source application repository (MIT License), containing the Raspberry Pi kiosk image, Express backend, React frontend, and unified deployment CLI.
-- **[wishboards/matching-engine](https://github.com/wishboards/matching-engine):** Zero-dependency dynamic identity matchmaking and rules engine (MIT License).
+- **[wishboards/wishboard](https://github.com/wishboards/wishboard):** The core application repository (CC BY-NC 4.0), containing the Raspberry Pi kiosk setup, Express backend, React frontend, and unified deployment CLI.
+- **[wishboards/matching-engine](https://github.com/wishboards/matching-engine):** Zero-dependency dynamic identity matchmaking, rules evaluation, and ruleset validation engine (CC BY-NC 4.0).
 - **[Documentation](https://wishboards.github.io/wishboard/):** Comprehensive guides for event hosts, kiosk hardware, and serverless architectures.
 
 ---
@@ -89,7 +97,7 @@ Copyright © 2026 Peter 'Happy' Thomas / Wishboard Project. All Rights Reserved.
 
 The website code, copywriting, design assets, trademarks, branding, and presentation of `wishboards.app` are proprietary and protected under copyright law. They are not licensed for redistribution or unauthorized commercial reproduction.
 
-The underlying software engines and libraries are independently licensed under the MIT License:
+The underlying software engines and libraries are independently licensed under the Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0):
 
-- [`wishboards/wishboard`](https://github.com/wishboards/wishboard/blob/main/LICENSE) (MIT)
-- [`wishboards/matching-engine`](https://github.com/wishboards/matching-engine/blob/main/LICENSE) (MIT)
+- [`wishboards/wishboard`](https://github.com/wishboards/wishboard/blob/main/LICENSE) (CC BY-NC 4.0)
+- [`wishboards/matching-engine`](https://github.com/wishboards/matching-engine/blob/main/LICENSE) (CC BY-NC 4.0)

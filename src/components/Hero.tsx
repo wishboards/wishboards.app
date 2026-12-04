@@ -6,7 +6,7 @@ export const Hero: React.FC = () => {
       <div className="container">
         <div className="hero-badge-wrap">
           <span className="badge badge-amber">
-            <span>🎲</span> Open Source Connection Board for Conventions &
+            <span>🎲</span> Source-Available Connection Board for Conventions &
             Gatherings
           </span>
         </div>

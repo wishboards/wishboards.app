@@ -169,7 +169,7 @@ export const Footer: React.FC = () => {
           </div>
 
           <div className="footer-nav-col">
-            <h4>Open Source</h4>
+            <h4>Source & Repositories</h4>
             <ul className="footer-links">
               <li>
                 <a
@@ -204,7 +204,7 @@ export const Footer: React.FC = () => {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  Core MIT License ↗
+                  Core CC BY-NC 4.0 License ↗
                 </a>
               </li>
             </ul>
