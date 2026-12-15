@@ -63,7 +63,7 @@ export const Hero: React.FC = () => {
           <div className="stat-card">
             <div className="stat-value">Card Scanner</div>
             <div className="stat-label">
-              OpenCV camera scanning for handwritten index cards
+              OpenCV.js &amp; Tesseract OCR scanning from phones or kiosks
             </div>
           </div>
         </div>

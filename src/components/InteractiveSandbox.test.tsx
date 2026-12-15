@@ -86,10 +86,10 @@ describe("InteractiveSandbox", () => {
       screen.getByText(/Rule: cross_match \(Mentoring ↔ Mentee\)/i),
     ).toBeInTheDocument();
 
-    // Test attribute_overlap (#Tabletop Tag)
-    fireEvent.click(screen.getByText(/Attribute Match: #Tabletop Tag/i));
+    // Test expansion (Tabletop RPG → Board Games)
+    fireEvent.click(screen.getByText(/Expansion: Tabletop RPG → Board Games/i));
     expect(
-      screen.getByText(/Rule: attribute_overlap \(Sticker: 🎲 Tabletop\)/i),
+      screen.getByText(/Rule: expansion \(Tabletop RPG → Board Games\)/i),
     ).toBeInTheDocument();
 
     // Test cross_match (Cosplayer ↔ Photographer)

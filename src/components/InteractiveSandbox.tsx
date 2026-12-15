@@ -509,8 +509,10 @@ export const InteractiveSandbox: React.FC = () => {
                       💡{" "}
                       <em>
                         On live boards, attendees can post anonymously with 1
-                        tap or use a 3-word passphrase account to manage
-                        multiple wishes and exchange private Wishmail.
+                        tap (receiving an auto-generated 3-word passphrase and
+                        QR manage link) or create a username + passphrase
+                        account to claim wishes, manage multiple posts, and
+                        exchange private Wishmail.
                       </em>
                     </span>
                   </div>
@@ -639,7 +641,7 @@ export const InteractiveSandbox: React.FC = () => {
                       onClick={() => setSelectedScenario("gm")}
                       className={`btn btn-sm ${selectedScenario === "gm" ? "btn-primary" : "btn-secondary"}`}
                     >
-                      Attribute Match: #Tabletop Tag
+                      Expansion: Tabletop RPG → Board Games
                     </button>
                     <button
                       type="button"
@@ -660,9 +662,14 @@ export const InteractiveSandbox: React.FC = () => {
                         matchRule = "Rule: cross_match (Mentoring ↔ Mentee)";
                       }
                     } else if (selectedScenario === "gm") {
-                      if (c.stickers.some((s) => s.includes("Tabletop"))) {
+                      if (
+                        c.stickers.some(
+                          (s) =>
+                            s.includes("Tabletop") || s.includes("Board Games"),
+                        )
+                      ) {
                         matchRule =
-                          "Rule: attribute_overlap (Sticker: 🎲 Tabletop)";
+                          "Rule: expansion (Tabletop RPG → Board Games)";
                       }
                     } else if (selectedScenario === "photo") {
                       if (
@@ -791,14 +798,15 @@ export const InteractiveSandbox: React.FC = () => {
                       HDMI for live animated corkboard display.
                     </li>
                     <li>
-                      📷 <strong>OpenCV Card Scanner:</strong> Connect any USB
-                      webcam to scan handwritten physical 3x5 index cards.
+                      📷 <strong>OpenCV.js &amp; OCR Card Scanner:</strong>{" "}
+                      Attendees scan physical 3x5 index cards from their phone
+                      camera (or a kiosk webcam) or upload a card photo.
                     </li>
                     <li>
-                      💾 <strong>Zero Cloud Dependency:</strong> libSQL/SQLite
-                      database resides directly on SD card, with optional
-                      offline local AI heuristics (<code>--enable-ai</code>,
-                      disabled by default).
+                      💾 <strong>Zero Cloud Dependency:</strong> Local
+                      libSQL/SQLite persistence on the SD card, optional offline
+                      local AI heuristics (<code>--enable-ai</code>, disabled by
+                      default), and automated 6-hour verified backups.
                     </li>
                   </ul>
                 </div>
