@@ -107,7 +107,9 @@ export const DeploymentGuide: React.FC = () => {
             </h3>
             <p style={{ color: "var(--text-secondary)", fontSize: "0.94rem" }}>
               Instant zero-maintenance deployment for virtual, hybrid, or
-              multi-venue conferences. Runs entirely in the AWS free tier.
+              multi-venue conferences. Runs within AWS free-tier compute and CDN
+              limits (~$0.52/month with a custom domain&apos;s Route 53 hosted
+              zone).
             </p>
 
             <ol className="deploy-steps-list">

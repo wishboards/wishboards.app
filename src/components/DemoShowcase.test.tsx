@@ -6,8 +6,8 @@ describe("DemoShowcase", () => {
   it("renders correct URLs for active stacks resolving #262", () => {
     render(<DemoShowcase />);
 
-    const lifestyleBtn = screen.getByText(/Launch Lifestyle Demo/i);
-    expect(lifestyleBtn.closest("a")).toHaveAttribute(
+    const conventionBtn = screen.getByText(/Launch Convention Demo/i);
+    expect(conventionBtn.closest("a")).toHaveAttribute(
       "href",
       "https://demo.wishboards.app",
     );
@@ -19,7 +19,9 @@ describe("DemoShowcase", () => {
     );
 
     // Sublinks
-    const corkboardLinks = screen.getAllByText(/Corkboard \(\/display\)/i);
+    const corkboardLinks = screen.getAllByText(
+      /Big-Screen Corkboard \(\/display\)/i,
+    );
     expect(corkboardLinks[0].closest("a")).toHaveAttribute(
       "href",
       "https://demo.wishboards.app/display",

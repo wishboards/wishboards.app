@@ -61,8 +61,8 @@ export const Header: React.FC = () => {
           >
             ⭐ GitHub
           </a>
-          <a href="#demos" className="btn btn-primary btn-sm">
-            Explore Demos
+          <a href="#sandbox" className="btn btn-primary btn-sm">
+            Try Sandbox
           </a>
         </div>
       </div>

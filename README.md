@@ -17,10 +17,10 @@ This repository contains the marketing, documentation showcase, and interactive 
 
 - **Interactive Product Sandbox:** An engaging, client-side simulator demonstrating attendee wish creation with identity stickers, real-time deterministic rule matching, and kiosk vs. serverless setup comparisons.
 - **Live Demonstrations Showcase:** Direct directory linking to live production demo stacks:
-  - [demo.wishboards.app](https://demo.wishboards.app) — Lifestyle & Community Meetup profile.
+  - [demo.wishboards.app](https://demo.wishboards.app) — Convention & Community Meetup profile.
   - [conference.wishboards.app](https://conference.wishboards.app) — Professional & Tech Unconference profile.
-  - [ai.wishboards.app](https://ai.wishboards.app) — Lifestyle profile with optional Cloud AI enabled for side-by-side comparison.
-- **Zero Cloud Costs:** Infrastructure runs 100% within the AWS Always Free Tier via Amazon CloudFront (OAC) and Amazon S3.
+  - [ai.wishboards.app](https://ai.wishboards.app) — Convention & Community profile with optional Cloud AI enabled for side-by-side comparison.
+- **Minimal Cloud Costs (~$0.52/mo):** Infrastructure runs within AWS Always Free Tier limits via Amazon CloudFront (OAC) and Amazon S3, plus a Route 53 hosted zone (~$0.50–$0.52/month) for custom domains.
 - **UI Component Catalog (Storybook):** Live interactive component explorer at [wishboards.github.io/wishboard/storybook](https://wishboards.github.io/wishboard/storybook/) across 4 themes and 5 tactile card swatches.
 
 ---

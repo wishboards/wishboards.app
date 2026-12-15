@@ -98,4 +98,37 @@ describe("InteractiveSandbox", () => {
       screen.getByText(/Rule: cross_match \(Cosplayer ↔ Photographer\)/i),
     ).toBeInTheDocument();
   });
+
+  it("resets both board cards and form inputs when clicking Reset Board", () => {
+    const { container } = render(<InteractiveSandbox />);
+
+    expect(
+      screen.queryByText(/Auto-pruning live feed/i),
+    ).not.toBeInTheDocument();
+
+    const topicInput = screen.getByLabelText(/Your Topic/i) as HTMLInputElement;
+    const textInput = screen.getByLabelText(
+      /Wish Description/i,
+    ) as HTMLTextAreaElement;
+
+    fireEvent.change(topicInput, { target: { value: "CUSTOM TOPIC" } });
+    fireEvent.change(textInput, {
+      target: { value: "Custom description to be cleared." },
+    });
+    fireEvent.click(screen.getByRole("button", { name: "Rose" }));
+    fireEvent.click(screen.getByText(/Pin to Corkboard/i));
+
+    expect(screen.getByText(/CUSTOM TOPIC/i)).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: /Reset Board/i }));
+
+    expect(screen.queryByText(/CUSTOM TOPIC/i)).not.toBeInTheDocument();
+    expect(topicInput.value).toBe("BOARD GAMES");
+    expect(textInput.value).toBe(
+      "Looking for 2 more players for Root tonight at 8pm in the hotel lobby!",
+    );
+    expect(
+      container.querySelector('.swatch-btn.active[aria-pressed="true"]'),
+    ).toHaveTextContent("Canary");
+  });
 });

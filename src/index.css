@@ -214,6 +214,11 @@ h4 {
 }
 
 /* Header Styles */
+section[id],
+footer[id] {
+  scroll-margin-top: 88px;
+}
+
 .site-header {
   position: sticky;
   top: 0;

@@ -12,7 +12,7 @@ export const Hero: React.FC = () => {
         </div>
 
         <h1 className="hero-title">
-          The Private, Disconnected Connection Board for{" "}
+          The Private, Disconnected Social Connection Board for{" "}
           <span className="gradient-text-amber">Real-World Events</span>
         </h1>
 
@@ -55,9 +55,9 @@ export const Hero: React.FC = () => {
             </div>
           </div>
           <div className="stat-card">
-            <div className="stat-value">Free Tier</div>
+            <div className="stat-value">~$0.52/mo</div>
             <div className="stat-label">
-              AWS serverless deployment costs $0/month
+              AWS serverless stack with a custom domain (Route 53 hosted zone)
             </div>
           </div>
           <div className="stat-card">
