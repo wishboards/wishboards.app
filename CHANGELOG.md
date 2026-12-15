@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/wishboards/wishboards.app/compare/wishboards.app-v0.6.0...wishboards.app-v0.6.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* align cost claims, polish UX/footer, and rebrand convention demo ([#55](https://github.com/wishboards/wishboards.app/issues/55)) ([bc244cd](https://github.com/wishboards/wishboards.app/commit/bc244cd6907661ff8fc3409300648318c1f42b78))
+
 ## [0.6.0](https://github.com/wishboards/wishboards.app/compare/wishboards.app-v0.5.0...wishboards.app-v0.6.0) (2026-11-22)
 
 
