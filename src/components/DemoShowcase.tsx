@@ -17,19 +17,18 @@ export const DemoShowcase: React.FC = () => {
         </div>
 
         <div className="demos-grid">
-          {/* Demo 1: Lifestyle / Community */}
+          {/* Demo 1: Convention & Community */}
           <div className="demo-card">
             <div>
               <div className="demo-card-header">
                 <span className="demo-icon">🎲</span>
                 <span className="badge badge-emerald">Live Stack</span>
               </div>
-              <h3 className="demo-title">Lifestyle & Community Meetup</h3>
+              <h3 className="demo-title">Convention &amp; Community Meetup</h3>
               <p className="demo-desc">
                 Tailored for gaming conventions, cosplay gatherings, fan
                 meetups, and local community events. Features interest-based
-                identity stickers, casual icebreakers, and room party
-                coordination.
+                identity stickers, casual icebreakers, and meetup coordination.
               </p>
               <div className="demo-tags">
                 <span className="demo-tag">🎲 Tabletop Gaming</span>
@@ -48,7 +47,7 @@ export const DemoShowcase: React.FC = () => {
                   className="btn btn-primary"
                   style={{ width: "100%" }}
                 >
-                  Launch Lifestyle Demo ↗
+                  Launch Convention Demo ↗
                 </a>
               </div>
               <div className="demo-links-row">
@@ -63,7 +62,7 @@ export const DemoShowcase: React.FC = () => {
                     target="_blank"
                     rel="noreferrer"
                   >
-                    📺 Corkboard (/display)
+                    📺 Big-Screen Corkboard (/display)
                   </a>
                   <a
                     href="https://demo.wishboards.app/poster"
@@ -130,7 +129,7 @@ export const DemoShowcase: React.FC = () => {
                     target="_blank"
                     rel="noreferrer"
                   >
-                    📺 Corkboard (/display)
+                    📺 Big-Screen Corkboard (/display)
                   </a>
                   <a
                     href="https://conference.wishboards.app/poster"
@@ -163,10 +162,10 @@ export const DemoShowcase: React.FC = () => {
                 <span className="badge badge-amber">Opt-In Demo</span>
               </div>
               <p className="demo-card-secondary-desc">
-                Runs the exact same <strong>Lifestyle</strong> event profile as{" "}
-                <code>demo.wishboards.app</code>, with the optional Cloud AI
-                provider turned on so you can compare human-in-the-loop tag
-                suggestions, real-time creator-only notifications, non-lossy
+                Runs the same <strong>Convention &amp; Community</strong> event
+                profile as <code>demo.wishboards.app</code>, with the optional
+                Cloud AI provider turned on so you can compare human-in-the-loop
+                tag suggestions, real-time creator-only notifications, non-lossy
                 card streamlining, and semantic search side-by-side against the
                 default AI-off stack.
               </p>

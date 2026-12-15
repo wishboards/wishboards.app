@@ -26,8 +26,8 @@
   },
   {
     "icon": "💰",
-    "title": "Zero Ongoing Costs",
-    "desc": "Host locally for the cost of a Raspberry Pi, or deploy serverless to AWS completely within the Always Free Tier (Lambda, API Gateway, CloudFront, and hosted Turso libSQL)."
+    "title": "Minimal Ongoing Costs",
+    "desc": "Host locally for the one-time cost of a Raspberry Pi, or deploy serverless to AWS within Always Free Tier compute and CDN limits (~$0.52/month for a custom domain's Route 53 hosted zone, with hosted Turso libSQL)."
   },
   {
     "icon": "🎛️",

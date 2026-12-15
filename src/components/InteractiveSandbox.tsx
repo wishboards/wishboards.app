@@ -36,6 +36,14 @@ const getRandomTilt = () => {
   return (buf[0] / 0xffffffff) * 4 - 2;
 };
 
+const DEFAULT_WISH_TOPIC = "BOARD GAMES";
+const DEFAULT_WISH_TEXT =
+  "Looking for 2 more players for Root tonight at 8pm in the hotel lobby!";
+const DEFAULT_STICKERS = ["🎲 Board Games", "🦊 Root"];
+const DEFAULT_ROLE = "Tabletop Gamer";
+const DEFAULT_PAPER: CardPaperColor = "canary";
+const DEFAULT_PIN: CardPinColor = "amber";
+
 const INITIAL_CARDS: WishCardData[] = [
   {
     id: "1",
@@ -85,17 +93,14 @@ export const InteractiveSandbox: React.FC = () => {
   >("writer");
 
   // Writer state
-  const [wishTopic, setWishTopic] = useState("BOARD GAMES");
-  const [wishText, setWishText] = useState(
-    "Looking for 2 more players for Root tonight at 8pm in the hotel lobby!",
-  );
-  const [selectedStickers, setSelectedStickers] = useState<string[]>([
-    "🎲 Board Games",
-    "🦊 Root",
-  ]);
-  const [activeRole, setActiveRole] = useState("Tabletop Gamer");
-  const [selectedPaper, setSelectedPaper] = useState<CardPaperColor>("canary");
-  const [selectedPin, setSelectedPin] = useState<CardPinColor>("amber");
+  const [wishTopic, setWishTopic] = useState(DEFAULT_WISH_TOPIC);
+  const [wishText, setWishText] = useState(DEFAULT_WISH_TEXT);
+  const [selectedStickers, setSelectedStickers] =
+    useState<string[]>(DEFAULT_STICKERS);
+  const [activeRole, setActiveRole] = useState(DEFAULT_ROLE);
+  const [selectedPaper, setSelectedPaper] =
+    useState<CardPaperColor>(DEFAULT_PAPER);
+  const [selectedPin, setSelectedPin] = useState<CardPinColor>(DEFAULT_PIN);
   const [cards, setCards] = useState<WishCardData[]>(INITIAL_CARDS);
   const [pinnedNotice, setPinnedNotice] = useState(false);
 
@@ -128,6 +133,17 @@ export const InteractiveSandbox: React.FC = () => {
         ? prev.filter((s) => s !== sticker)
         : [...prev, sticker],
     );
+  };
+
+  const handleResetBoard = () => {
+    setCards(INITIAL_CARDS);
+    setWishTopic(DEFAULT_WISH_TOPIC);
+    setWishText(DEFAULT_WISH_TEXT);
+    setSelectedStickers(DEFAULT_STICKERS);
+    setActiveRole(DEFAULT_ROLE);
+    setSelectedPaper(DEFAULT_PAPER);
+    setSelectedPin(DEFAULT_PIN);
+    setPinnedNotice(false);
   };
 
   const handlePinWish = (e: React.FormEvent) => {
@@ -516,11 +532,11 @@ export const InteractiveSandbox: React.FC = () => {
                         color: "var(--text-muted)",
                       }}
                     >
-                      Simulated Big-Screen Corkboard (Auto-pruning live feed)
+                      Simulated Big-Screen Corkboard
                     </span>
                     <button
                       type="button"
-                      onClick={() => setCards(INITIAL_CARDS)}
+                      onClick={handleResetBoard}
                       style={{
                         background: "none",
                         border: "none",
@@ -829,8 +845,9 @@ export const InteractiveSandbox: React.FC = () => {
                     }}
                   >
                     <li>
-                      ✓ <strong>100% Free Tier:</strong> Hosted Turso libSQL +
-                      AWS Lambda + API Gateway + CloudFront.
+                      ✓ <strong>~$0.52/mo Serverless:</strong> Hosted Turso
+                      libSQL + AWS Lambda + API Gateway + CloudFront within free
+                      tiers, plus a custom domain&apos;s Route 53 hosted zone.
                     </li>
                     <li>
                       ✓ <strong>Real-time WebSockets:</strong> Live

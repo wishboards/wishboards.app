@@ -9,7 +9,7 @@ describe("App Component", () => {
     // Brand and Hero
     expect(screen.getAllByText(/Wishboard/i).length).toBeGreaterThan(0);
     expect(
-      screen.getByText(/The Private, Disconnected Connection Board/i),
+      screen.getByText(/The Private, Disconnected Social Connection Board/i),
     ).toBeInTheDocument();
 
     // Interactive Demo Section
@@ -20,7 +20,7 @@ describe("App Component", () => {
       screen.getByText(/Experience Live Demonstrations/i),
     ).toBeInTheDocument();
     expect(
-      screen.getByText(/Lifestyle & Community Meetup/i),
+      screen.getByText(/Convention & Community Meetup/i),
     ).toBeInTheDocument();
     expect(
       screen.getByText(/Professional & Tech Unconference/i),
@@ -37,7 +37,9 @@ describe("App Component", () => {
     ).toBeInTheDocument();
 
     // Footer with Copyright
-    expect(screen.getByText(/All Rights Reserved/i)).toBeInTheDocument();
+    expect(
+      screen.getByText(/Wishboard Project\. All Rights Reserved\./i),
+    ).toBeInTheDocument();
   });
 
   it("links to current Starlight documentation paths without legacy slugs", () => {
@@ -77,6 +79,26 @@ describe("App Component", () => {
       "href",
       "https://github.com/wishboards/wishboard/blob/main/LICENSE",
     );
+
+    const websiteLicenseLink = screen.getByText(
+      /Website License \(All Rights Reserved\)/i,
+    );
+    expect(websiteLicenseLink.closest("a")).toHaveAttribute(
+      "href",
+      "https://github.com/wishboards/wishboards.app/blob/main/LICENSE",
+    );
+
+    const contactLink = screen.getByText(/Contact & Issues/i);
+    expect(contactLink.closest("a")).toHaveAttribute(
+      "href",
+      "https://github.com/wishboards/wishboards.app/issues",
+    );
+
+    expect(screen.getAllByText(/~\$0\.52\/mo/i).length).toBeGreaterThan(0);
+    expect(container.textContent).not.toMatch(/\$0\/month/i);
+    expect(
+      screen.getByText(/no cookies, analytics, or third-party trackers/i),
+    ).toBeInTheDocument();
 
     expect(screen.getByText(/validateRuleset/i)).toBeInTheDocument();
     expect(

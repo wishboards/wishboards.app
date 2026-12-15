@@ -37,6 +37,19 @@ export const Footer: React.FC = () => {
               A private, disconnected social connection board for conventions,
               conferences, and community gatherings.
             </p>
+            <p
+              id="privacy"
+              style={{
+                fontSize: "0.82rem",
+                color: "var(--text-muted)",
+                lineHeight: 1.5,
+                marginTop: 12,
+              }}
+            >
+              <strong>Privacy:</strong> This site uses no cookies, analytics, or
+              third-party trackers. Interactive sandbox entries remain strictly
+              in local browser state.
+            </p>
           </div>
 
           <div className="footer-nav-col">
@@ -48,7 +61,7 @@ export const Footer: React.FC = () => {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  Lifestyle / Community Demo ↗
+                  Convention &amp; Community Demo ↗
                 </a>
               </li>
               <li>
@@ -66,43 +79,7 @@ export const Footer: React.FC = () => {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  Lifestyle Demo (Optional AI) ↗
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://wishboards.github.io/wishboard/storybook/"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  UI Component Catalog (Storybook) ↗
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://demo.wishboards.app/display"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Big-Screen Corkboard (/display) ↗
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://demo.wishboards.app/poster"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Wi-Fi Sign Generator (/poster) ↗
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://demo.wishboards.app/account"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Account & Wishmail (/account) ↗
+                  AI Comparison Demo ↗
                 </a>
               </li>
             </ul>
@@ -207,6 +184,24 @@ export const Footer: React.FC = () => {
                   Core CC BY-NC 4.0 License ↗
                 </a>
               </li>
+              <li>
+                <a
+                  href="https://github.com/wishboards/wishboards.app/blob/main/LICENSE"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Website License (All Rights Reserved) ↗
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/wishboards/wishboards.app/issues"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Contact &amp; Issues ↗
+                </a>
+              </li>
             </ul>
           </div>
         </div>
@@ -217,11 +212,11 @@ export const Footer: React.FC = () => {
             Rights Reserved.
           </div>
           <div style={{ display: "flex", gap: 16 }}>
-            <span>Privacy-First</span>
+            <a href="#privacy">Privacy-First</a>
             <span>•</span>
             <span>Zero Tracking</span>
             <span>•</span>
-            <span>Offline Capable</span>
+            <span>Offline Capable (Pi Kiosk)</span>
           </div>
         </div>
       </div>
