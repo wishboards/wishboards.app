@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.2](https://github.com/wishboards/wishboards.app/compare/wishboards.app-v0.6.1...wishboards.app-v0.6.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* align site claims with shipped wishboard and matching-engine capabilities ([b57c812](https://github.com/wishboards/wishboards.app/commit/b57c81201ffd0e85f62c19f75b264f1b8ce6b1df))
+
 ## [0.6.1](https://github.com/wishboards/wishboards.app/compare/wishboards.app-v0.6.0...wishboards.app-v0.6.1) (2026-12-15)
 
 
