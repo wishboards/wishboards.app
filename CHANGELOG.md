@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.4](https://github.com/wishboards/wishboards.app/compare/wishboards.app-v0.6.3...wishboards.app-v0.6.4) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update cross-spawn, semver, and minimatch in lockfile ([#64](https://github.com/wishboards/wishboards.app/issues/64)) ([fecb9d3](https://github.com/wishboards/wishboards.app/commit/fecb9d3ae311a8ab1838b497872f758a9b9a989f))
+
 ## [0.6.3](https://github.com/wishboards/wishboards.app/compare/wishboards.app-v0.6.2...wishboards.app-v0.6.3) (2026-12-18)
 
 
