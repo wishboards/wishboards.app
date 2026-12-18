@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.3](https://github.com/wishboards/wishboards.app/compare/wishboards.app-v0.6.2...wishboards.app-v0.6.3) (2026-12-18)
+
+
+### Bug Fixes
+
+* **ci:** allow indirect dev-only semver-minor updates to auto-merge ([#63](https://github.com/wishboards/wishboards.app/issues/63)) ([d1a7f93](https://github.com/wishboards/wishboards.app/commit/d1a7f93f0ab49fcbb592c6bb97516a695a036d06))
+* **ci:** fix dependabot-automerge metadata keys, ecosystems, and gh repo flag ([#61](https://github.com/wishboards/wishboards.app/issues/61)) ([350cc67](https://github.com/wishboards/wishboards.app/commit/350cc67ce38e7ad49e6742bf3de1fbcc4e41bd62))
+
 ## [0.6.2](https://github.com/wishboards/wishboards.app/compare/wishboards.app-v0.6.1...wishboards.app-v0.6.2) (2026-12-18)
 
 
