@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.0](https://github.com/wishboards/wishboards.app/compare/wishboards.app-v0.6.5...wishboards.app-v0.7.0) (2026-12-26)
+
+
+### Features
+
+* **dns:** add status.wishboards.app CNAME record ([#72](https://github.com/wishboards/wishboards.app/issues/72)) ([f7d113e](https://github.com/wishboards/wishboards.app/commit/f7d113e277cee157e5d78c260991be943d5759e7))
+* themed deployment status dashboard ([#70](https://github.com/wishboards/wishboards.app/issues/70)) ([77c3591](https://github.com/wishboards/wishboards.app/commit/77c35915a28aa821f700d7eab2e638f788d745e3))
+
 ## [0.6.5](https://github.com/wishboards/wishboards.app/compare/wishboards.app-v0.6.4...wishboards.app-v0.6.5) (2026-12-23)
 
 
