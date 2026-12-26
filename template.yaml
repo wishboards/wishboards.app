@@ -206,6 +206,18 @@ Resources:
         DNSName: !GetAtt CloudFrontDistribution.DomainName
         HostedZoneId: Z2FDTNDATAQYW2
 
+  # Route 53 CNAME Record for standalone GitHub Pages status page (wishboards/status)
+  StatusDnsRecordCNAME:
+    Type: AWS::Route53::RecordSet
+    Condition: HasHostedZone
+    Properties:
+      HostedZoneId: !Ref HostedZoneId
+      Name: !Sub "status.${DomainName}"
+      Type: CNAME
+      TTL: "300"
+      ResourceRecords:
+        - wishboards.github.io
+
 Outputs:
   WebsiteBucketName:
     Value: !Ref WebsiteBucket
