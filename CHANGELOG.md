@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.5](https://github.com/wishboards/wishboards.app/compare/wishboards.app-v0.6.4...wishboards.app-v0.6.5) (2026-12-23)
+
+
+### Bug Fixes
+
+* **watchdog:** assign tracking issue via WATCHDOG_ASSIGNEE variable ([#68](https://github.com/wishboards/wishboards.app/issues/68)) ([741fd72](https://github.com/wishboards/wishboards.app/commit/741fd7282a06b5964392318f92589fe169ea56f2))
+
 ## [0.6.4](https://github.com/wishboards/wishboards.app/compare/wishboards.app-v0.6.3...wishboards.app-v0.6.4) (2026-12-18)
 
 
