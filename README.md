@@ -101,3 +101,15 @@ The underlying software engines and libraries are independently licensed under t
 
 - [`wishboards/wishboard`](https://github.com/wishboards/wishboard/blob/main/LICENSE) (CC BY-NC 4.0)
 - [`wishboards/matching-engine`](https://github.com/wishboards/matching-engine/blob/main/LICENSE) (CC BY-NC 4.0)
+
+## Status dashboard & repository relationships
+
+The Deployment status section is a themed, pure consumer of the public
+JSON at https://wishboards-status.wishboards.workers.dev/api/status,
+published by [wishboards/status](https://github.com/wishboards/status)
+(a Cloudflare Worker monitoring from outside our AWS infrastructure).
+There is no code or build-time dependency in either direction: if the
+monitor is unreachable the section reports "status unavailable" and the
+site is otherwise unaffected. Only public deployments appear; private
+targets are monitored via that repo's Worker secrets and never reach
+this site. Design/acceptance: wishboards/wishboard#805.

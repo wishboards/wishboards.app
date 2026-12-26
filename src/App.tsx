@@ -6,6 +6,7 @@ import { DemoShowcase } from "./components/DemoShowcase";
 import { FeaturePillars } from "./components/FeaturePillars";
 import { DeploymentGuide } from "./components/DeploymentGuide";
 import { Footer } from "./components/Footer";
+import { StatusDashboard } from "./components/StatusDashboard";
 
 export const App: React.FC = () => {
   return (
@@ -20,6 +21,7 @@ export const App: React.FC = () => {
         <DemoShowcase />
         <FeaturePillars />
         <DeploymentGuide />
+        <StatusDashboard />
       </main>
       <Footer />
     </div>
